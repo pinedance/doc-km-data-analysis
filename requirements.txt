@@ -1,4 +1,4 @@
 glove_python
 tensorflow
-bokeh==1.04
+bokeh==3.8.2
 
