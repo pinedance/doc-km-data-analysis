@@ -1,5 +1,5 @@
 url_nbviewer = "https://nbviewer.jupyter.org"
-url_github = "/github/pinedance/workshop-KM-data-analysis"
+url_github = "/github/pinedance/doc-km-data-analysis"
 url_path = "/blob/master/notebooks"
 url_full = url_nbviewer + url_github + url_path
 

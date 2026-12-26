@@ -159,7 +159,7 @@ title : How to Analysis Text Data of Traditional East Asian Medicine
 year : 2019
 month : 02
 keywords : Data Analysis, Traditional East Asian Medicine, Traditional Korean Medicine, Traditional Chinese Medicine
-available from : https://github.com/pinedance/workshop-KM-data-analysis
+available from : https://github.com/pinedance/doc-km-data-analysis
 ```
 
 © 2019 Junho Oh.
